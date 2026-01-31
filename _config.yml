@@ -13,14 +13,15 @@ timezone: Asia/Shanghai   # ← 这里改成上海时区（你的位置在 LA，
 # ↓ --------------------------
 title: 起不少名的博客   # ← 你的博客主标题，支持中文
 
-tagline: Rust ·  Python · Windows · Linux · 代码 · 生活记录   # ← 副标题 / slogan，建议简短吸引人
+tagline: Rust · Python · Windows · Linux · 代码 · 生活记录   # ← 副标题 / slogan，建议简短吸引人
 
 description: >-   # ← 站点描述，用于 SEO 和 RSS 订阅
   一个在 Los Angeles 的非科班程序员的个人博客，记录编程、代码日常和生活点滴。
 
 # Fill in the protocol & hostname for your site.
 # 必须改成你的站点地址（注意不要加结尾的 /）
-url: "https://da.github.io"   # ← 必须改成这个！你的站点是 da.github.io
+url: "https://da.github.io"   # ← 必须改成这个！
+baseurl: ""
 
 github:
   username: dareps   # ← 你的 GitHub 用户名
@@ -31,10 +32,10 @@ twitter:
 social:
   # Change to your full name.
   name:    # ← 你的全名，会显示在文章作者和页脚版权
-  email: your@email.com   # ← 改成你的真实邮箱（可选，但推荐填）
+  email:    # ← 改成你的真实邮箱（可选，但推荐填）
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/   # ← 你的 X 首页（第一个链接会作为版权链接）
+    - https://twitter.com  # ← 你的 X 首页（第一个链接会作为版权链接）
     - https://github.com/dareps   # ← 你的 GitHub 首页
     # 可以继续加其他社交链接，例如：
     # - https://www.linkedin.com/in/你的ID
